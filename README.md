@@ -1,36 +1,33 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-  <img src="assets/hero-dark.svg" width="100%" alt="Cin (@Cinnamley) — Java, NeoForge & Forge, GLSL Shaders" />
-</picture>
+<a href="https://cinnamley.github.io/BIO-cinnamley123g/"><img src="./assets/observatory.svg" width="100%" alt="Cinnamley • Minecraft modder and shader developer • Open NEODITRONIX Observatory"></a>
 
 <p align="center">
-  <a href="https://github.com/Cinnamley?tab=repositories">Repositories</a> · <a href="#minecraft-development">Minecraft development</a> · <a href="#coding-assistants">Coding assistants</a>
+  <strong><a href="https://cinnamley.github.io/BIO-cinnamley123g/">✦ Enter my universe</a></strong>　 ·　 <a href="https://github.com/Cinnamley?tab=repositories">Browse my code</a>　 ·　 <a href="https://github.com/Cinnamley/BIO-cinnamley123g">Bio source</a>
 </p>
 
-## Minecraft development
+## Hey, I’m Cin 👋
 
-I’m Cin. I build Minecraft mods in Java, animate custom entities, and write GLSL shaders. I care about how quickly a hit registers, how a rig moves, and how smoothly a scene renders.
+I build Minecraft mods, rig 3D characters and write shaders. My favorite moment is when the hit lands, the animation snaps into place and the particles light up on the same frame.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/pipeline-light.svg" />
-  <img src="assets/pipeline-dark.svg" width="100%" alt="Development pipeline: 3D and Rigging, Mod Architecture, Shader Pass, Runtime Tuning" />
-</picture>
-
-| What I build | Tools I use |
-| :--- | :--- |
-| Combat timing, movement states and entity behavior | Java · NeoForge · Forge · Mixin |
-| Articulated meshes and keyframe animation | Blockbench · Blender |
-| Lighting, particles and shader passes | GLSL · OpenGL |
-| Asset processing and build scripts | Python · JSON · Git · VS Code |
-
-<h3 align="center">Coding assistants</h3>
+### Coding agents
 
 <p align="center">
-  <a href="https://claude.ai"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/HEAD/packages/static-svg/icons/claude-color.svg" width="36" height="36" align="middle" alt="" /> <b>Claude</b></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://chatgpt.com/codex"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/HEAD/packages/static-svg/icons/codex-color.svg" width="36" height="36" align="middle" alt="" /> <b>Codex</b></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://antigravity.google"><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/HEAD/packages/static-svg/icons/antigravity-color.svg" width="36" height="36" align="middle" alt="" /> <b>Antigravity</b></a>
+  <a href="https://claude.ai/"><img src="./assets/claude.svg" alt="Claude" width="32%"></a>
+  <a href="https://chatgpt.com/codex"><img src="./assets/codex.svg" alt="Codex" width="32%"></a>
+  <a href="https://antigravity.google/"><img src="./assets/antigravity.svg" alt="Antigravity" width="32%"></a>
 </p>
+
+### Inside my workshop
+
+| Area | What I work on | Tools |
+| :--- | :--- | :--- |
+| 🟠 **Gameplay** | Combat timing, movement and entity behavior | Java · NeoForge · Forge · Mixin |
+| 🟣 **Animation** | Character rigs, meshes and keyframes | Blockbench · Blender |
+| 🟢 **Rendering** | Lighting, particles and frame pacing | GLSL · OpenGL |
+
+### ✦ NEODITRONIX Observatory
+
+[Explore my interactive bio ↗](https://cinnamley.github.io/BIO-cinnamley123g/)　·　Headphones recommended 🎧
+
+Step into a layered 2.5D scene, follow the lyrics in sync with the music and switch to the 3D stage.
+
+<sub>Agent icons by <a href="https://github.com/lobehub/lobe-icons">Lobe Icons</a>.</sub>
